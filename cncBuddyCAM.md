@@ -5,7 +5,7 @@
 * Use Auto-Hide button to toggle the auto-hide mode of the window
 * Window (Right click mouse) to display the context menu
 
-## Shortcut Keys
+## Menu Shortcut Keys
 * MenuItem_New = Control-N
 * MenuItem_Open = Control-O
 * MenuItem_Save = Control-S
@@ -25,3 +25,11 @@
 * MenuItem_Operation_Pocket = Alt-P
 * MenuItem_Operation_Inside = Alt-I
 * MenuItem_Operation_Outside = Alt-O
+
+## Workspace Shortcut Keys
+* SvgDrawAreaContainer Zoom In/Out = Control-MouseWheel
+
+## Drawtools Shortcut Keys
+* DrawEllipse as Circle = Control + [Drag a GrabHandle]
+* DrawRectangle as Square = Control + [Drag a GrabHandle]
+
