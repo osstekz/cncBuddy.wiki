@@ -19,7 +19,7 @@
     - Analog devices: NESControl or Joystick 
     - PC keyboard 
 
-![CncBuddyUI](https://github.com/osstekz/cncBuddy/images/cncBuddyUI.png)
+![CncBuddyUI](https://raw.githubusercontent.com/osstekz/cncBuddy/master/images/cncBuddyUI.png)
 
 If you would like to see additional functionality, feel free to post an enhancement/change request.
 
